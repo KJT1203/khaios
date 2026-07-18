@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KhaiOS</title>
+<meta name="description" content="KhaiOS — a web operating system by Khai Jian. Pronounced 'chaos'.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1420'/%3E%3Ctext x='32' y='44' font-family='Segoe UI,sans-serif' font-size='34' font-weight='700' fill='%234fd1a5' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="wp-aurora">
+
+<div id="boot">
+  <pre id="bios"></pre>
+  <div id="bootlogo" class="hidden">
+    <div class="blogo">KhaiOS</div>
+    <div class="bsub">pronounced “chaos”</div>
+    <div class="bbar"><i></i></div>
+  </div>
+  <div class="bskip">click anywhere to skip</div>
+</div>
+
+<div id="desktop" class="hidden">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div id="icons"></div>
+  <div id="winlayer"></div>
+  <div id="startmenu" class="hidden"></div>
+  <div id="ctxmenu" class="hidden"></div>
+  <div id="taskbar">
+    <button id="startbtn" title="Start"><span class="klogo">K</span></button>
+    <div id="tasks"></div>
+    <div id="clockbox"><div id="clock"></div><div id="dateline"></div></div>
+  </div>
+</div>
+
+<script src="os.js"></script>
+</body>
+</html>
